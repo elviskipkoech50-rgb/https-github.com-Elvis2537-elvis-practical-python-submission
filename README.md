@@ -1,19 +1,37 @@
-# https-github.com-Elvis2537-elvis-practical-python-submission
-Reg no T006/303417/2024 , Elvis Kipkoech 
-File Descriptions:
-integer.py: Shows integer variables and basic arithmetic (+, -, *, /, %, //).
-float.py: Demonstrates float numbers and calculations like BMI.
-boolean.py: Boolean values and comparison operators (==, >, etc.).
-string.py: String operations, concatenation, slicing, and methods.
-list.py: List creation, add/remove/update, and looping.
-tuple.py: Tuple example and note on immutability.
-set.py: Set with unique elements, add/remove.
-dictionary.py: Student dictionary with key-value access and updates.
-selection.py: If-elif-else examples for pass/fail, even/odd, largest number.
-looping.py: For and while loops for printing numbers, tables, sums, evens.
-builtin_functions.py: Uses len, max, min, sum, etc., and input/print.
-user_defined_functions.py: Custom functions for add, area, prime, factorial, student info.
-lambda_functions.py: Lambda for add, multiply, sort, filter, map.
-classes.py: Student class with objects.
-class_variables.py: Shows shared class variable like school name.
-class_methods.py: Class with init, class var, and @classmethod.
+# Loan Application Management System
+
+## Student Information
+**Student Name:** Elvis Kipkoech  
+**Course:** Computer Science
+
+## Project Description
+The Loan Application Management System is a Python-based application for recording and managing customer loan applications. It allows users to enter customer information, record loan requests, search applications, and update loan statuses.
+
+## Main Features
+- Customer registration
+- Loan application
+- View loan applications
+- Search by Customer ID
+- Update loan status
+- Pending, Approved, and Rejected statuses
+
+## Technologies Used
+- Python
+- Lists
+- Dictionaries
+- Functions
+- Loops
+- Conditional statements
+- Input and output
+
+## How to Run
+1. Open `loan_management_system.py` in a Python environment.
+2. Run the program.
+3. Select an option from the menu.
+4. Enter the requested information.
+
+## Future Improvements
+The system can later be extended with a database, login system, repayment tracking, reports, and a graphical user interface.
+
+## Conclusion
+This project demonstrates how Python can be used to manage loan applications and organize customer loan records in a simple and efficient way.
